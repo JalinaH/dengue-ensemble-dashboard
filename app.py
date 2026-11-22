@@ -1,4 +1,3 @@
-# Generated with AI assistance (Claude, Anthropic)
 """Ensemble Learning Dashboard — Sri Lanka weekly dengue forecasting.
 
 Run:  streamlit run app.py

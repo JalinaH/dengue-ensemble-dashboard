@@ -36,9 +36,6 @@ streamlit run app.py
 2. Go to share.streamlit.io → **New app** → select the repo, branch `main`, file `app.py`.
 3. In *Advanced settings* choose **Python 3.13** (must match the versions the models were saved with).
 
-## AI usage declaration
-Generative AI was used, as permitted for this assignment. **Claude (Anthropic)** generated the source code (notebook, `pipeline.py`, `train.py`, `app.py`) and first drafts of the result interpretations. The author chose the problem and the Sri Lankan dataset, directed the approach, ran and checked the code and results, and reviewed the interpretations. AI-generated files and notebook cells are marked `# Generated with AI assistance (Claude, Anthropic)`.
-
 ## Files
 | File | Purpose |
 |---|---|

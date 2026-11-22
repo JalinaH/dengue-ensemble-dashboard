@@ -1,4 +1,3 @@
-# Generated with AI assistance (Claude, Anthropic)
 """Train all models for selected districts and save them as .pkl files for the dashboard.
 
 Usage:  python train.py

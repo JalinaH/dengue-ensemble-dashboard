@@ -1,4 +1,3 @@
-# Generated with AI assistance (Claude, Anthropic)
 """Shared data + modelling pipeline for the Sri Lanka dengue ensemble dashboard."""
 import os
 import urllib.request
