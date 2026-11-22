@@ -22,7 +22,7 @@ Weekly dengue cases by district (2006–2026) from the **Weekly Epidemiological 
 Evaluation: last 104 weeks held out, one-step-ahead forecasts, RMSE / MAE / MAPE.
 
 ## Key result
-The **ARIMA + Random Forest hybrid** is the most robust model: best in 4 of 6 districts and the best mean rank across all models. ARIMA captures trend and seasonality; the forest corrects its non-linear errors.
+**Hybrid models are the most robust:** the top 3 of 19 models by mean rank across six districts are all hybrids. **ARIMA + Random Forest** wins the most districts (3 of 6), and averaging the best ensemble with the best time-series model never ranks below 4th. ARIMA captures trend and seasonality; the ensemble corrects its non-linear errors.
 
 ## Run locally
 ```bash
