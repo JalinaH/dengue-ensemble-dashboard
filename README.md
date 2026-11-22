@@ -2,6 +2,8 @@
 
 Interactive dashboard comparing **bagging, boosting, stacking** and **hybrid time-series models** for forecasting weekly dengue cases in Sri Lankan districts.
 
+**🔗 Live app:** https://dengue-ensemble-dashboard-app.streamlit.app/
+
 **Author:** Gunathunga G. A. J. H. (224062T) — Faculty of Information Technology, University of Moratuwa
 
 ![Dashboard](docs/dashboard.png)
